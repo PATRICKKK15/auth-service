@@ -1,0 +1,10 @@
+# Binaries
+auth-service
+*.exe
+*.out
+
+# Env files
+.env
+
+# Build cache
+vendor/
